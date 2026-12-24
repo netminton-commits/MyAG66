@@ -34,7 +34,7 @@
 
     <application
         android:name=".ui.MyApplication"
-        android:allowBackup="false"
+        android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="MyAG66"
         android:localeConfig="@xml/locales_config"
